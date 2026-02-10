@@ -1,15 +1,38 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="es">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Mini Proyecto</title>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Actividad: Página con CSS y JS</title>
     <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-    <h1 id="mensaje">¡Hola, GitHub!</h1>
-    <button id="boton">Haz clic</button>
+    <header class="site-header">
+        <h1>Mi Página Interactiva</h1>
+        <button id="themeToggle" class="btn">Modo oscuro</button>
+    </header>
 
-    <script src="java.js"></script>
+    <main class="container">
+        <section class="card">
+            <h2>Lista dinámica</h2>
+            <form id="itemForm">
+                <input id="itemInput" type="text" placeholder="Añade un elemento..." required>
+                <button class="btn" type="submit">Añadir</button>
+            </form>
+            <ul id="itemList" class="item-list"></ul>
+        </section>
+
+        <section class="card">
+            <h2>Reloj</h2>
+            <div id="clock" class="clock">--:--:--</div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <small>Hecho con ❤️ — Ejemplo educativo</small>
+    </footer>
+
+    <script src="java.js" defer></script>
 </body>
 </html>
+
